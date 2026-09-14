@@ -1,0 +1,13 @@
+The National University conducts an examination of X students in Y subjects.
+Your task is to compute the average scores of each student.
+
+Code:
+x, y = map(int,input().split())
+
+marks = []
+
+for _ in range(y) :
+    marks.append(map(float,input().split()))
+
+for a in zip(*marks):
+    print(sum(a)/y)
